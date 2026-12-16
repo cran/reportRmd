@@ -1,7 +1,7 @@
 Package: reportRmd
 Title: Tidy Presentation of Clinical Reporting
-Version: 0.1.4
-Date: 2026-10-30
+Version: 0.1.4.1
+Date: 2026-12-16
 Authors@R: c(
     person(given="Lisa",family="Avery",email = "lisa.avery@uhn.ca",role=c("cre","aut"),comment=c(ORCID="0000-0002-8431-5143")),
     person(given="Ryan",family="Del Bel",email = "rdelbel@gmail.com",role="aut"),
@@ -37,7 +37,7 @@ VignetteBuilder: knitr
 Config/roxygen2/version: 8.0.0
 RoxygenNote: 8.0.0
 NeedsCompilation: no
-Packaged: 2026-10-30 15:43:49 UTC; lisaavery
+Packaged: 2026-12-16 19:53:06 UTC; lisaavery
 Author: Lisa Avery [cre, aut] (ORCID: <https://orcid.org/0000-0002-8431-5143>),
   Ryan Del Bel [aut],
   Osvaldo Espin-Garcia [aut],
@@ -51,4 +51,4 @@ Author: Lisa Avery [cre, aut] (ORCID: <https://orcid.org/0000-0002-8431-5143>),
   Wei Xu [aut]
 Maintainer: Lisa Avery <lisa.avery@uhn.ca>
 Repository: CRAN
-Date/Publication: 2026-10-30 20:00:02 UTC
+Date/Publication: 2026-12-16 21:00:02 UTC

@@ -1,7 +1,7 @@
-7edf00ef97b42bc7c96150d26ec71a33 *DESCRIPTION
+2e04b13700c3f8b767d613af30565e5a *DESCRIPTION
 8d362ecf4ea728368c084d74761309ec *LICENSE
 e67b9125296e558b12ff9cf05d1a9275 *NAMESPACE
-53ef466dcfde360a00579220200c3613 *NEWS.md
+a7c2d796f39322b92bc36d55bd76cd60 *NEWS.md
 8df052bd5a0626b2824c2de7c772b6ce *R/autoreg.R
 9e0c12a9e53c531429fb26bdd52919d9 *R/autosum.R
 febb8554a773b35e0871a2caefd1ae6c *R/data.R
@@ -12,10 +12,10 @@ a2f50a19f841397d8949a14a416f4e25 *R/ggkmcif3.R
 9132f936120649ba61afdaf7ab071c88 *R/helper.R
 42d160a0efa1b62e8dd77c4608664a0d *R/imports.R
 32258cb36f37993ff89619ff47b0536c *R/lblCode.R
-5d19d5efb2b4911b0f8f1fa1e09d7c91 *R/main.R
+e47ccf51d6359c216a99d19eded4275a *R/main.R
 ec89847da6a97f3c3f02650e68390742 *R/model_registry.R
 dddb232fe2e013a49dd90e4efe9f39bc *R/predsum.R
-8834c79e83d118a93c9a1fe1573db641 *R/rm_compactsum.R
+f6814ab248d09b47dbb7ba2b150cf450 *R/rm_compactsum.R
 18e087a9b6b615c6907fe29327b71f0b *R/rm_mvsum2.R
 e3adc3d424c45ac9ccef635641f6a0d4 *R/rm_uvsum2.R
 c9ab817a42142c371b20d7a1182ec0b4 *R/sysdata.rda
@@ -26,7 +26,7 @@ f655bebdcd940889d2fbdb048e53409d *build/vignette.rds
 7ae4ff60fc865ffc33edbea636166df9 *data/pembrolizumab.rda
 0a8c2ffc3e737e53c0562e10d3ad632c *inst/doc/reportRmd.R
 6d77631322b94362147adad1b2c7b8ab *inst/doc/reportRmd.Rmd
-d16dfc06d6d0a1d501c8e4a4e35536ab *inst/doc/reportRmd.html
+0c3bce7e872034f44a1a865f065d0a37 *inst/doc/reportRmd.html
 ab202100e7313bbd1d67e8614675d67f *man/GVIF.Rd
 d1ab411cbc3304d9eb1a978ee782c2e3 *man/add_censor_marks.Rd
 f27df8b93e1b72050fe7f884c0485107 *man/add_cif_hazard_ratios.Rd
@@ -156,11 +156,12 @@ b5b4fa08f1720c2e1b8b46ba96df225e *man/rm_mvsum.Rd
 8f27d32c9e0c0841e085082f933c7d7e *tests/testthat/mytests.R
 40425c63ef75186b26cb959f8bdec7c9 *tests/testthat/test-cox-cluster.R
 641f739905cd19617c9828ddfe2fe4a9 *tests/testthat/test-plots.R
+5c760a1690573aa61efe4766307b2045 *tests/testthat/test-rm_compactsum-fixes.R
 b1c280915299a2a3e01cddc7eb5917da *tests/testthat/test-rm_covsum-compactsum.R
 ff48c4be7cf0fe72bfe8a9b17d609f63 *tests/testthat/test-rm_mvsum-include_unadjusted.R
 377c9b76c79489188a48f3cc8efa0b4f *tests/testthat/test-rm_uvsum.R
 75f4e5bf225758a174f3f49fe884faec *tests/testthat/test-survsum-cifsum-predsum.R
-6c70dd97697438889b20e1d18d1edb03 *tests/testthat/test_calculations.R
+9702acdb999edb0caf194db83b580340 *tests/testthat/test_calculations.R
 ed525cc0f7e474fa6510238387e5af60 *vignettes/images/forestmv.png
 368c988b6765ece0f7beca5b269110a1 *vignettes/images/forestmv.png.png
 0947549855a5d3172bde4fc2e034c253 *vignettes/images/forestmv_unadj.png
